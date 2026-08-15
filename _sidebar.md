@@ -3,6 +3,7 @@
 # World-Gen
 * test
 # Storage
+* [Storage Progression](https://github.com/MiaBun/starlit-valley-odyssey-gamedocs/wiki/Storage_Progression)
 # Mining
 # Dimensions
 # Skills
