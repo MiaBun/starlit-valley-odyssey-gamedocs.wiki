@@ -22,4 +22,5 @@
 # The Community
 # Ginger Island
 # Fishing
-# Bugs, Longwings and Insects
+# Bugs, Longwings and Insects Collecting
+# Backporting from future releases and side games
