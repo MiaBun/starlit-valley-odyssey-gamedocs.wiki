@@ -24,3 +24,14 @@
 # Fishing
 # Bugs, Longwings and Insects Collecting
 # Backporting from future releases and side games
+* Bats and Pots Update (1.20.3)
+* Armored Paws Update (1.20.5)
+* Tricky Trials Update (1.21)
+* The Garden Awakens (1.21.4)
+* Spring to Life (1.21.5)
+* Chase the Skies (1.21.6)
+* The Copper Age (1.21.9)
+* Mounts of Mayhem (1.21.11)
+* Tiny Takeover (26.1)
+* Chaos Cubed (26.2)
+* (26.3)
