@@ -6,6 +6,45 @@
 * [Storage Progression](https://github.com/MiaBun/starlit-valley-odyssey-gamedocs/wiki/Storage_Progression)
 # Mining
 # Dimensions
+* Overworld
+* The Mines
+* Ginger Island
+* Volcano Dungeon
+* Álfheimr
+* Jötunheimr
+* Múspellsheimr
+* Niflheimr
+* Vanaheimr
+* helheimr
+* the sift
+* Ásgarðr
+* Bifröst
+* svartálfaheimr
+* The Moon
+* Mars
+* Space Station
+* Venus
+* Mercury
+* Jupiter
+* Europa
+* Abydoss
+* Neptune
+* Saturn
+* Uranus
+* Pluto
+* Chulak
+* Dakara
+* Tollana
+* Lantea
+* Genii Homeworld
+* Asuras
+* Athos
+* Hoff
+* Gallifrey
+* Karn
+* Krontep
+* Edge of the Universe
+* Tree of Life
 # Skills
 # Artisan Machines
 # Economy
