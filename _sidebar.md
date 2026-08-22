@@ -46,6 +46,13 @@
 * Edge of the Universe
 * Tree of Life
 # Skills
+* Farming
+* Mining
+* Foraging
+* Fishing
+* Combat
+* Tech Tree
+* The Elder Eda
 # Artisan Machines
 # Economy
 # Farming
@@ -55,9 +62,71 @@
 # Hexerei
 # Create
 # Gregtech
+* Steam
+* ULV
+* LV
+* MV
+* HV
+* EV
+* IV
+* LuV
+* ZPM
+* UV
+* UHV
+* UEV
+* UIV
+* UXV
+* OPV
+* MAX
 # Norse Mythology
+* Álfheimr
+* Jötunheimr
+* Múspellsheimr
+* Niflheimr
+* Vanaheimr
+* helheimr
+* the sift
+* Ásgarðr
+* Bifröst
+* svartálfaheimr
 # Cooking
 # Advancements
+* Chapter 1
+* Chapter 2
+* Chapter 3
+* Chapter 4
+* Chapter 5
+* Chapter 6
+* Botania
+* Ars Nouveau
+* Hexerei
+* Blood Magic
+* Steam
+* ULV
+* LV
+* MV
+* HV
+* EV
+* IV
+* LuV
+* ZPM
+* UV
+* UHV
+* UEV
+* UIV
+* UXV
+* OPV
+* MAX
+* Álfheimr
+* Jötunheimr
+* Múspellsheimr
+* Niflheimr
+* Vanaheimr
+* helheimr
+* the sift
+* Ásgarðr
+* Bifröst
+* svartálfaheimr
 # The Community
 # Ginger Island
 # Fishing
